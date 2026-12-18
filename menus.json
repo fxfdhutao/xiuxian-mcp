@@ -1,0 +1,371 @@
+{
+  "人物": {
+    "": []
+  },
+  "背包": {
+    "": [
+      "Button 灵宝玩法说明",
+      "Button #PageDown",
+      "Button 刷新装备",
+      "Button 刷新背包",
+      "Button 开始熔铸",
+      "Button 熔铸说明",
+      "Button 修正格数错误",
+      "Button 扩充一格背包"
+    ]
+  },
+  "扩容": {
+    "背包2": [
+      "Button 刷新背包2",
+      "Button 修正格数错误",
+      "Button 扩充一格背包 / 5000仙币",
+      "Button 解锁背包2 / 5W仙币"
+    ],
+    "背包3": [
+      "Button 刷新背包3",
+      "Button 修正格数错误",
+      "Button 扩充一格背包 / 5000仙币",
+      "Button 解锁背包3 / 5W仙币"
+    ],
+    "背包4": [
+      "Button 刷新背包4",
+      "Button 修正格数错误",
+      "Button 扩充一格背包 / 5000仙币",
+      "Button 解锁背包4 / 5W仙币"
+    ],
+    "背包5": [
+      "Button 刷新背包5",
+      "Button 修正格数错误",
+      "Button 扩充一格背包 / 5000仙币",
+      "Button 解锁背包5 / 5W仙币"
+    ],
+    "背包6": [
+      "Button 刷新背包6",
+      "Button 修正格数错误",
+      "Button 扩充一格背包 / 5000仙币",
+      "Button 解锁背包6 / 5W仙币"
+    ],
+    "背包7": [
+      "Button 刷新背包7",
+      "Button 修正格数错误",
+      "Button 扩充一格背包 / 5000仙币",
+      "Button 解锁背包7 / 5W仙币"
+    ],
+    "背包8": [
+      "Button 刷新背包8",
+      "Button 修正格数错误",
+      "Button 扩充一格背包 / 5000仙币",
+      "Button 解锁背包8 / 5W仙币"
+    ],
+    "背包9": [
+      "Button 刷新背包9",
+      "Button 修正格数错误",
+      "Button 扩充一格背包 / 5000仙币",
+      "Button 解锁背包9 / 5W仙币"
+    ],
+    "强化": [
+      "Button 刷新强化背包",
+      "Button 修正格数错误",
+      "Button 扩充一格背包 / 5000仙币",
+      "Button 解锁强化背包 / 5W仙币"
+    ],
+    "说明": [
+      "Button #PageDown"
+    ]
+  },
+  "仓库": {
+    "": [
+      "Button 刷新仓库",
+      "Button 修正仓库格数",
+      "CheckBox #JingJieGouXuan",
+      "ComboBox #JingJieXuanZe",
+      "CheckBox #ZhuangBeiTypeGouXuan",
+      "ComboBox #ZhuangBeiTypeXuanZe",
+      "Button 全部分解成灵石",
+      "Button 全部卖出换金币",
+      "Button 全部转移至背包"
+    ]
+  },
+  "门派": {
+    "建 筑": [
+      "Button 刷新数据",
+      "Button 升级说明"
+    ],
+    "后 山": [
+      "Button 刷新数据",
+      "Button 玩法说明",
+      "Button 查看背包",
+      "Button 一键种植",
+      "Button 一键收割",
+      "Button 一键浇水"
+    ],
+    "成 员": [
+      "Button 刷新数据",
+      "Button 申请列表"
+    ],
+    "日 志": [
+      "List #listBox",
+      "Button 刷新数据"
+    ],
+    "我 的": [
+      "Button 刷新数据"
+    ],
+    "设 置": [
+      "Button 修正自己改名后门派内名字未变",
+      "Button 掌门修正所有改名后未同步的名字",
+      "Button 门派改名后同步聊天前缀",
+      "Edit #GaiMing",
+      "Button 确认改名(免费)",
+      "Edit #ShenQingXiuWei",
+      "Button 确认设置",
+      "Button 查看设置"
+    ],
+    "分 成": [
+      "Button 查看本周分成",
+      "Button 领取我的本周分成"
+    ],
+    "商 店": [
+      "Button 5贡献兑换1次修为"
+    ],
+    "说 明": [
+      "Button #PageDown"
+    ],
+    "宗 门": [
+      "Button 刷新数据"
+    ]
+  },
+  "历练": {
+    "": [
+      "Button 开始",
+      "Button 停止",
+      "Button 历练补偿机制",
+      "Button 洗点功能",
+      "CheckBox 历练获得的",
+      "ComboBox #liLianZhuangBeiJingJie",
+      "ComboBox #liLianMaiOrFenJie"
+    ]
+  },
+  "洞府": {
+    "": [
+      "Button 开始",
+      "Button 停止",
+      "Button 刷新道侣信息",
+      "Edit #DaoLvName",
+      "Button 申请道侣",
+      "Button 分道扬镳"
+    ]
+  },
+  "BOSS": {
+    "": [
+      "Button 报名",
+      "Button 获 取 结 果",
+      "Button 点击查看各BOSS爆率",
+      "Button 真·BOSS烛龙"
+    ]
+  },
+  "挑战": {
+    "": [
+      "Button 刷新数据",
+      "RadioButton 物理攻击",
+      "RadioButton 道术攻击",
+      "List #listBox"
+    ]
+  },
+  "娱乐": {
+    "": [
+      "Button 大乱斗",
+      "Button PK",
+      "Button 燕双鹰",
+      "Button 天梯赛",
+      "Button 天下一",
+      "Button 宝库",
+      "Button 灵宠",
+      "Button 副本",
+      "Button 领取每周副本次数",
+      "Button 个人主页",
+      "Button 投票",
+      "Button 塔防",
+      "Button 师徒系统"
+    ]
+  },
+  "市井": {
+    "": [
+      "TreeItem 灵宝",
+      "Button #Expander",
+      "TreeItem 头部装备",
+      "TreeItem 上衣装备",
+      "TreeItem 下衣装备",
+      "TreeItem 鞋子装备",
+      "TreeItem 武器装备",
+      "TreeItem 法宝",
+      "TreeItem 佩饰",
+      "TreeItem 消耗品(随便选境界)",
+      "ComboBox #comboBox",
+      "Button 点击搜索",
+      "Button 刷新我的摊位",
+      "Button 开通摊位",
+      "Button 升级1格数"
+    ]
+  },
+  "兑换": {
+    "非酋点数兑换": [
+      "Button 兑换10福袋（1000非酋点数）",
+      "Button 兑换1次真BOSS抽奖次数（688非酋点数）",
+      "Button 兑换1次非酋宝箱（100仙币+30非酋点）",
+      "Button 点击查看非酋点数"
+    ],
+    "灵玉兑换": [
+      "Button 兑换随机玉佩，包含顶级玉佩(536灵玉)",
+      "Button 点击查看灵玉数量"
+    ],
+    "灵草兑换": [
+      "Button 兑换下品运势丹(3灵草，1体力，不可交易)",
+      "Button 兑换中品运势丹(6灵草，1体力，不可交易)",
+      "Button 兑换上品运势丹(9灵草，1体力，不可交易)",
+      "Button 兑换洗练丹·化神(10灵草，1体力，不可交易)",
+      "Button 兑换洗练丹·练虚(30灵草，2体力，不可交易)",
+      "Button 兑换洗练丹·合体(70灵草，3体力，不可交易)",
+      "Button 兑换洗练丹·大乘(180灵草，4体力，不可交易)",
+      "Button 兑换洗练丹·渡劫(250灵草，5体力，不可交易)",
+      "Button 兑换洗练丹·地仙(430灵草，7体力，不可交易)",
+      "Button 兑换洗练丹·真仙(740灵草，9体力，不可交易)",
+      "Button 兑换洗练丹·玄仙(950灵草，11体力，不可交易)",
+      "Button 点击查看灵草数量"
+    ],
+    "法宝碎片兑换": [
+      "Button 兑换随机法宝，包含顶级法宝（536碎片）",
+      "Button 点击查看碎片数量"
+    ],
+    "金币兑换": [
+      "Button 点击兑换1精力（700金币）",
+      "Button 点击兑换10精力（7000金币）",
+      "Button 点击兑换1000灵草（35000金币）",
+      "Button 点击兑换10000灵石（35000金币）",
+      "Button 点击兑换1福袋（800金币）",
+      "Button 兑换BOSS补报名机会（1000金币）",
+      "Button 点击查看金币"
+    ],
+    "天梯点兑换": [
+      "Button 点击兑换10精力（20天梯点）",
+      "Button 点击兑换3幸运点（9天梯点）",
+      "Button 点击兑换1福袋（5天梯点）",
+      "Button 点击兑换1随机属性（6天梯点）",
+      "Button 点击兑换随机装备（500天梯点）",
+      "Button 点击兑换随机法宝（750天梯点）",
+      "Button 点击兑换随机称号（1250天梯点）",
+      "Button 点击查看天梯点"
+    ],
+    "好感度兑换": [
+      "Button 兑换20鲜花 / 200好感度",
+      "Button 查看剩余好感度和鲜花"
+    ],
+    "宝箱积分兑换": [
+      "Button 【脸黑认证】* 5 / 500积分",
+      "Button 【天选垫子】* 5 / 500积分",
+      "Button 【强制欧化】* 5 / 500积分",
+      "Button 【玄学破防者】* 5 / 500积分",
+      "Button 【官方心疼奖】* 5 / 500积分",
+      "Button 【天命保底侠】* 5 / 500积分",
+      "Button 【开箱苦行僧】* 5 / 500积分",
+      "Button 【非洲老干部】* 5 / 500积分",
+      "Button 【感动服务器】* 5 / 500积分",
+      "Button 【黑幕】* 5 / 500积分",
+      "Button 【兑换随机灵宠卡】* 1 / 50积分",
+      "Button 【兑换随机灵宝碎片】* 1 / 20积分",
+      "Button 【？？？？】* 5 / 500积分",
+      "Button 【挂关一下】* 5 / 500积分",
+      "Button 【凭什么】* 5 / 500积分",
+      "Button #PageDown",
+      "Button 查看宝箱积分"
+    ],
+    "大洋兑换": [
+      "Button 兑换1福袋 / 5大洋",
+      "Button 兑换5幸运点 / 12大洋",
+      "Button 兑换洗练丹·天仙(不可交易) / 25大洋",
+      "Button 兑换称号【百发百中】(可交易) / 600大洋",
+      "Button 查看大洋数量"
+    ],
+    "每日兑换": [
+      "Button 周一：3W仙币兑换200幸运点",
+      "Button 周二：3W仙币兑换100福袋",
+      "Button 周三：3W仙币兑换1000修为",
+      "Button 周四：3W仙币兑换1个随机灵宝碎片",
+      "Button 周五：3W仙币兑换兑20宝箱积分",
+      "Button 每日：3.8W灵币兑换10灵露",
+      "Button 点击查看仙币"
+    ],
+    "仙币兑换": [
+      "Button 1万灵币兑换1万仙币",
+      "Button 5万灵币兑换5万仙币",
+      "Button 25万灵币兑换25万仙币",
+      "Button 100万灵币兑换100万仙币",
+      "Button 兑换6500金币（5000仙币）",
+      "Button 点击兑换1福袋（400仙币）",
+      "Button 兑换10幸运点（1600仙币）",
+      "Button 兑换福运当头称号（188000仙币）",
+      "Button 兑换洪福齐天称号（288000仙币）",
+      "Button 兑换金石为开称号（138000仙币）",
+      "Button 兑换金玉满堂称号（188000仙币）",
+      "Button 兑换红包令（99999仙币）",
+      "Button ?",
+      "Button 兑换宗门令（150000仙币）",
+      "Button 点击查看仙币"
+    ]
+  },
+  "排行榜": {
+    "": [
+      "Button 修为榜",
+      "Button 资产榜",
+      "Button 五行属性榜",
+      "Button 身体属性榜",
+      "Button 装备评分榜",
+      "Button 点我同步数据，你的最新所有数据将会同步至排行榜",
+      "Button 挑战榜",
+      "Button PK积分榜",
+      "Button 答题榜",
+      "Button 签到榜",
+      "Button 善恶榜"
+    ]
+  },
+  "奇遇": {
+    "": [
+      "Button 刷新奇遇",
+      "Edit #QiYuNeiRong",
+      "Edit #QiYuA",
+      "Edit #QiYuB"
+    ]
+  },
+  "设置": {
+    "": [
+      "RadioButton 最小化时放至托盘",
+      "RadioButton 最小化时至任务栏",
+      "CheckBox 关闭背包实时减库存",
+      "CheckBox 双击装备转移至强化背包",
+      "RadioButton 点击关闭时最小化",
+      "RadioButton 点击关闭时退出",
+      "CheckBox 禁止弹窗提示",
+      "Edit #GaiMing",
+      "Button 确认改名",
+      "ComboBox #GenderComboBox",
+      "Button 确认修改性别",
+      "Button 刷新称号",
+      "Button 脱下称号",
+      "Button 发红包/福包",
+      "Button 发灵包",
+      "Button 置顶窗口"
+    ]
+  },
+  "反馈": {
+    "": [
+      "Edit #FanKuiTiJiao_TextBox",
+      "Button 提交",
+      "Button 刷新我的反馈",
+      "Button 刷新常见问题"
+    ]
+  },
+  "攻略": {
+    "": [
+      "Button #PageDown"
+    ]
+  }
+}
